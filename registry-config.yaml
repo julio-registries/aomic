@@ -1,7 +1,8 @@
 # The title and description of the registry, shown in its site
 registry:
-  title: Feature registry
-  description: Features computed with junifer
+  title: AOMIC
+  description: Features computed with junifer on the Amsterdam Open MRI 
+    Collection (AOMIC) datasets
 
 # The families of the values of the parameters of the markers (e.g., of the
 # parcellations), to filter the features by family and by variant (e.g., the
@@ -64,40 +65,46 @@ mappings:
       display_name: WU-Minn HCP1200
       tags:
         - HCP1200
-      description: HCP1200 3T/7T MR scans from young healthy adults twins and non-twin siblings (ages 22-35)
+      description: HCP1200 3T/7T MR scans from young healthy adults twins and 
+        non-twin siblings (ages 22-35)
 
     - class: DataladHCP1200
       display_name: WU-Minn HCP1200
       tags:
         - HCP1200
-      description: HCP1200 3T/7T MR scans from young healthy adults twins and non-twin siblings (ages 22-35)
+      description: HCP1200 3T/7T MR scans from young healthy adults twins and 
+        non-twin siblings (ages 22-35)
 
     - class: DataladAOMICID1000
       display_name: AOMIC ID1000
       tags:
         - AOMIC
         - ID1000
-      description: Amsterdam Open MRI Collection (AOMIC) ID1000 3T MR scans from 928 participants
+      description: Amsterdam Open MRI Collection (AOMIC) ID1000 3T MR scans from
+        928 participants
 
     - class: DataladAOMICPIOP1
       display_name: AOMIC PIOP1
       tags:
         - AOMIC
         - PIOP1
-      description: Amsterdam Open MRI Collection (AOMIC) PIOP1 3T MR scans from 216 participants
+      description: Amsterdam Open MRI Collection (AOMIC) PIOP1 3T MR scans from 
+        216 participants
 
     - class: DataladAOMICPIOP2
       display_name: AOMIC PIOP2
       tags:
         - AOMIC
         - PIOP2
-      description: Amsterdam Open MRI Collection (AOMIC) PIOP2 3T MR scans from 226 participants
+      description: Amsterdam Open MRI Collection (AOMIC) PIOP2 3T MR scans from 
+        226 participants
 
     - class: DMCC13Benchmark
       display_name: DMCC13 Benchmark
       tags:
         - DMCC
-      description: Dual Mechanisms of Cognitive Control data for 13 subjects used as a benchmark dataset for comparing preprocessing pipelines
+      description: Dual Mechanisms of Cognitive Control data for 13 subjects 
+        used as a benchmark dataset for comparing preprocessing pipelines
 
     - class: JuselessDataladAOMICID1000VBM
       display_name: AOMIC ID1000 VBM
@@ -142,7 +149,8 @@ mappings:
         - fMRI
         - Aggregation
         - Parcellation
-      description: Signal extraction from Region of Interests (ROIs) based on deterministic atlas, computed using specific aggregation function
+      description: Signal extraction from Region of Interests (ROIs) based on 
+        deterministic atlas, computed using specific aggregation function
 
     - class: SphereAggregation
       display_name: Aggregation
@@ -150,7 +158,9 @@ mappings:
         - fMRI
         - Aggregation
         - Coordinates
-      description: Signal extraction from Region of Interests (ROIs) based on spherical region around coordinates, computed using specific aggregation function
+      description: Signal extraction from Region of Interests (ROIs) based on 
+        spherical region around coordinates, computed using specific aggregation
+        function
 
     - class: MapsAggregation
       display_name: Aggregation
@@ -158,7 +168,8 @@ mappings:
         - fMRI
         - Aggregation
         - Maps
-      description: Signal extraction from Region of Interests (ROIs) based on probabilistic atlas, computed using specific aggregation function
+      description: Signal extraction from Region of Interests (ROIs) based on 
+        probabilistic atlas, computed using specific aggregation function
 
     - class: FunctionalConnectivityParcels
       display_name: Functional Connectivity
@@ -190,7 +201,8 @@ mappings:
         - fMRI
         - ALFF/fALFF
         - Parcellation
-      description: Amplitude of low-frequency fluctuations (ALFF) and fractional ALFF (fALFF) computed on parcellations
+      description: Amplitude of low-frequency fluctuations (ALFF) and fractional
+        ALFF (fALFF) computed on parcellations
       outputs:
         alff: ALFF
         falff: fALFF
@@ -201,7 +213,8 @@ mappings:
         - fMRI
         - ALFF/fALFF
         - Coordinates
-      description: Amplitude of low-frequency fluctuations (ALFF) and fractional ALFF (fALFF) computed on coordinates
+      description: Amplitude of low-frequency fluctuations (ALFF) and fractional
+        ALFF (fALFF) computed on coordinates
       outputs:
         alff: ALFF
         falff: fALFF
@@ -212,7 +225,8 @@ mappings:
         - fMRI
         - ALFF/fALFF
         - Maps
-      description: Amplitude of low-frequency fluctuations (ALFF) and fractional ALFF (fALFF) computed on maps
+      description: Amplitude of low-frequency fluctuations (ALFF) and fractional
+        ALFF (fALFF) computed on maps
       outputs:
         alff: ALFF
         falff: fALFF
@@ -271,7 +285,8 @@ mappings:
         - fMRI
         - FC
         - Parcellation
-      description: Cross-parcellation functional connectivity computed on two parcellations
+      description: Cross-parcellation functional connectivity computed on two 
+        parcellations
 
     - class: TemporalSNRParcels
       display_name: Temporal signal-to-noise ratio
@@ -279,7 +294,8 @@ mappings:
         - fMRI
         - tSNR
         - Parcellation
-      description: Temporal signal-to-noise (tSNR) ratio computed on parcellation
+      description: Temporal signal-to-noise (tSNR) ratio computed on 
+        parcellation
 
     - class: TemporalSNRSpheres
       display_name: Temporal signal-to-noise ratio
@@ -302,7 +318,8 @@ mappings:
       tags:
         - fMRI
         - Parcellation
-      description: Root sum of squares of edgewise timeseries computed on parcellation
+      description: Root sum of squares of edgewise timeseries computed on 
+        parcellation
 
     - class: HurstExponent
       display_name: Hurst Exponent of timeseries
@@ -318,7 +335,8 @@ mappings:
         - fMRI
         - Entropy
         - Parcellation
-      description: Area under the curve of Multiscale Entropy measure of timeseries
+      description: Area under the curve of Multiscale Entropy measure of 
+        timeseries
 
     - class: PermEntropy
       display_name: Permutation Entropy of timeseries
@@ -357,7 +375,8 @@ mappings:
       tags:
         - sMRI
         - BrainPrint
-      description: Computed BrainPrint measure from FreeSurfer-derived surface data
+      description: Computed BrainPrint measure from FreeSurfer-derived surface 
+        data
       outputs:
         areas: BrainPrint areas
         distances: BrainPrint distances
